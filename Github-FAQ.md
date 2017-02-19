@@ -5,6 +5,7 @@ Github does not include node modules automatically, ionic serve should work afte
 
 ## A file I made isn't showing up
 Run: git add -A
+
 This command adds files to things github is keeping track of
 
 ## How to get current github code
